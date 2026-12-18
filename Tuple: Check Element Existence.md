@@ -10,8 +10,11 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-Add code here
-
+x = ('a', 'b', 'p', 1, 2, 3, 8)
+print('p' in x)
+print(8 in x)
 ## Output
-
+True
+True
 ## Result
+Thus, the Python program to check if the elements 'p' and 8 exist within a given tuple using the in operator was executed successfully and the output was verified.
